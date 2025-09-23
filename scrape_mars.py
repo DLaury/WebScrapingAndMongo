@@ -5,6 +5,18 @@ import requests
 import time
 
 def scrape():
+    """
+    Scrapes various Mars-related data from different websites.
+
+    Returns:
+        dict: A dictionary containing the scraped data, including:
+              - 'news_title': The latest Mars news title.
+              - 'news_par': The paragraph associated with the latest news.
+              - 'feat_img': The URL of the featured Mars image.
+              - 'weather': The latest Mars weather tweet.
+              - 'table': An HTML table of Mars facts.
+              - 'hemispheres': A list of dictionaries, each containing the title and image URL of Mars hemispheres.
+    """
     # Create url variable for later use
     url = 'https://mars.nasa.gov/news/'
 
