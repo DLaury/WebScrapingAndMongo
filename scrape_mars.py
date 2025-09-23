@@ -5,6 +5,7 @@ import requests
 import time
 
 def scrape():
+    print(1 + 1)
     # Create url variable for later use
     url = 'https://mars.nasa.gov/news/'
 
