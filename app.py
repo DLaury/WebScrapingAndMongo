@@ -1,4 +1,4 @@
-from flask import Flask, render_template, redirect
+from flask import Flask, render_template, redirect, request
 from flask_pymongo import PyMongo
 import scrape_mars
 
@@ -33,6 +33,12 @@ def scraper():
     
     # Go back to the home page
     return redirect("/", code=302)
+
+# New route for user input
+@app.route("/greet", methods=["POST"])
+def greet_user():
+    user_input = request.form["user_input"]
+    return f"Hello, {user_input}! It's great to see you."
 
 if __name__ == "__main__":
     app.run(debug=True)
